@@ -301,13 +301,24 @@
   <!-- FOOTNOTES -->
   <div class="footnotes">
     <p><strong>CSU raises:</strong> Average Faculty/AP raises from CSU's Office of Budgets 10-Year Salary Summaries. Individual raises may differ.</p>
-    <p><strong>Inflation data:</strong> Denver-Aurora-Lakewood CPI-U (BLS).</p>
+    <p><strong>Inflation data:</strong> Year-over-year change in the <a href="https://fred.stlouisfed.org/series/CUUSA433SA0" target="_blank" rel="noopener">Denver-Aurora-Lakewood CPI-U annual average index (BLS)</a>, calendar year mapped to the following fiscal year. The current fiscal year's figure is a forecast until BLS publishes the final annual average.</p>
      </div>
 
 </div><!-- end .page -->
 
 <script>
 // ── DATA ─────────────────────────────────────────────────────────────────────
+// csuRate: Average Faculty/AP salary increase approved by the CSU Board of
+//   Governors for that fiscal year, from CSU's Office of Budgets 10-Year
+//   Salary Increase Summaries (https://www.budgets.colostate.edu/).
+// cpiRate: Year-over-year % change in the BLS Denver-Aurora-Lakewood CPI-U
+//   ANNUAL AVERAGE index (series CUUSA433SA0), calendar year vs. the prior
+//   calendar year, mapped to the fiscal year that begins that July
+//   (e.g. CY2024 vs. CY2023 -> FY24-25). Source data + methodology:
+//   https://fred.stlouisfed.org/series/CUUSA433SA0
+//   FY26-27's cpiRate is a forecast for CY2026 (not yet complete) and should
+//   be replaced with the actual annual-average change once BLS publishes it
+//   (usually early the following year).
 var TIMELINE = [
   { fy: "FY12-13", label: "FY2012\u201313", csuRate: 0.030,  cpiRate: 0.01943, note: null },
   { fy: "FY13-14", label: "FY2013\u201314", csuRate: 0.030,  cpiRate: 0.02771, note: null },
