@@ -547,14 +547,12 @@ function render() {
     },
     {
       label: "Real Value Change",
-      value: fmt(Math.abs(totalGap)),
-      sub:   totalGap >= 0 ? "Ahead of inflation" : "Behind inflation",
+      value: (totalGap >= 0 ? "+" : "-") + fmt(Math.abs(totalGap)),
       color: totalGap >= 0 ? GREEN : RED
     },
     {
       label: "Real Percent Change",
       value: (realD >= 0 ? "+" : "") + realD.toFixed(1) + "%",
-      sub:   "",
       color: realD >= 0 ? GREEN : RED
     }
   ];
