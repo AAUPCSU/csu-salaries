@@ -4,48 +4,48 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CSU Raises vs. the Cost of Living — CSU-AAUP</title>
-  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
-      background: #f0f0f0;
-      font-family: 'Merriweather', Georgia, serif;
-      color: #1a1a1a;
+      background: #ffffff;
+      font-family: 'Inter', Arial, sans-serif;
+      color: #1e1e1e;
       min-height: 100vh;
     }
 
     /* ── HEADER BANNER ── */
     .header-banner {
-      background: #c60c30;
-      padding: 36px 24px 32px;
+      background: #C8102E;
+      padding: 36px 0 32px;
     }
     .header-inner {
       max-width: 960px;
       margin: 0 auto;
+      padding: 0 24px;
     }
     .eyebrow {
       font-size: 11px;
       letter-spacing: 0.18em;
       text-transform: uppercase;
       color: rgba(255,255,255,0.70);
-      font-family: Arial, sans-serif;
+      font-family: 'Inter', Arial, sans-serif;
       margin-bottom: 12px;
     }
     h1 {
       font-size: clamp(20px, 3.5vw, 34px);
-      font-weight: 700;
+      font-weight: 600;
       line-height: 1.2;
       color: #ffffff;
       margin-bottom: 14px;
-      font-family: 'Merriweather', Georgia, serif;
+      font-family: 'Inter', Arial, sans-serif;
     }
     .subtitle {
-      font-size: 13px;
-      color: rgba(255,255,255,0.88);
-      line-height: 1.8;
-      font-style: italic;
+      font-size: 14px;
+      color: rgba(255,255,255,0.92);
+      line-height: 1.7;
     }
 
     /* ── PAGE WRAPPER ── */
@@ -59,7 +59,7 @@
     .panel {
       background: #ffffff;
       border: 1px solid #dde1e6;
-      border-top: 3px solid #c60c30;
+      border-top: 3px solid #C8102E;
       border-radius: 4px;
       padding: 20px 24px;
       margin-bottom: 20px;
@@ -71,7 +71,7 @@
       letter-spacing: 0.1em;
       text-transform: uppercase;
       margin-bottom: 16px;
-      font-family: Arial, sans-serif;
+      font-family: 'Inter', Arial, sans-serif;
     }
 
     /* ── SLIDERS ── */
@@ -88,7 +88,7 @@
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: #6b7280;
-      font-family: Arial, sans-serif;
+      font-family: 'Inter', Arial, sans-serif;
       margin-bottom: 8px;
     }
     input[type=range] {
@@ -118,28 +118,28 @@
     }
     #salarySlider::-webkit-slider-thumb { background: #1a7a3c; }
     #salarySlider::-moz-range-thumb     { background: #1a7a3c; }
-    #yearSlider::-webkit-slider-thumb   { background: #c60c30; }
-    #yearSlider::-moz-range-thumb       { background: #c60c30; }
+    #yearSlider::-webkit-slider-thumb   { background: #C8102E; }
+    #yearSlider::-moz-range-thumb       { background: #C8102E; }
     .slider-ends {
       display: flex;
       justify-content: space-between;
       font-size: 10px;
       color: #9ca3af;
       margin-top: 4px;
-      font-family: Arial, sans-serif;
+      font-family: 'Inter', Arial, sans-serif;
     }
     .slider-value { text-align: center; min-width: 120px; }
     .slider-value .big {
       font-size: 24px;
       font-weight: 700;
       letter-spacing: -0.02em;
-      color: #1a1a1a;
-      font-family: 'Merriweather', Georgia, serif;
+      color: #1e1e1e;
+      font-family: 'Inter', Arial, sans-serif;
     }
     .slider-value .small {
       font-size: 10px;
       color: #9ca3af;
-      font-family: Arial, sans-serif;
+      font-family: 'Inter', Arial, sans-serif;
       margin-top: 3px;
     }
 
@@ -153,7 +153,7 @@
     .card {
       background: #ffffff;
       border: 1px solid #dde1e6;
-      border-top: 3px solid #c60c30;
+      border-top: 3px solid #C8102E;
       border-radius: 4px;
       padding: 16px 18px;
     }
@@ -162,20 +162,20 @@
       color: #6b7280;
       letter-spacing: 0.1em;
       text-transform: uppercase;
-      font-family: Arial, sans-serif;
+      font-family: 'Inter', Arial, sans-serif;
       margin-bottom: 6px;
     }
     .card-value {
       font-size: 20px;
       font-weight: 700;
       letter-spacing: -0.02em;
-      font-family: 'Merriweather', Georgia, serif;
+      font-family: 'Inter', Arial, sans-serif;
     }
     .card-sub {
       font-size: 10px;
       color: #9ca3af;
       margin-top: 5px;
-      font-family: Arial, sans-serif;
+      font-family: 'Inter', Arial, sans-serif;
     }
 
     /* ── CHARTS ── */
@@ -187,7 +187,7 @@
       width: 100%;
       border-collapse: collapse;
       font-size: 12px;
-      font-family: Arial, sans-serif;
+      font-family: 'Inter', Arial, sans-serif;
     }
     th {
       text-align: left;
@@ -212,7 +212,7 @@
       font-size: 11px;
       color: #9ca3af;
       line-height: 1.75;
-      font-family: Arial, sans-serif;
+      font-family: 'Inter', Arial, sans-serif;
     }
     .footnotes p { margin-bottom: 5px; }
     .footnotes strong { color: #6b7280; }
@@ -391,7 +391,7 @@ var lineChartInst = null;
 var barChartInst  = null;
 
 var axisStyle = {
-  ticks: { color: "#9ca3af", font: { family: "Arial, sans-serif", size: 10 } },
+  ticks: { color: "#9ca3af", font: { family: "Inter, Arial, sans-serif", size: 10 } },
   grid:  { color: "#f0f0f0" }
 };
 
@@ -399,13 +399,13 @@ var tooltipStyle = {
   backgroundColor: "#ffffff",
   borderColor: "#dde1e6",
   borderWidth: 1,
-  titleColor: "#1a1a1a",
+  titleColor: "#1e1e1e",
   bodyColor:  "#374151"
 };
 
 function initCharts() {
   Chart.defaults.color = "#6b7280";
-  Chart.defaults.font.family = "Arial, sans-serif";
+  Chart.defaults.font.family = "Inter, Arial, sans-serif";
 
   lineChartInst = new Chart(document.getElementById("lineChart"), {
     type: "line",
@@ -428,13 +428,13 @@ function initCharts() {
         {
           label: "Inflation Equivalent Salary",
           data: [],
-          borderColor: "#c60c30",
+          borderColor: "#C8102E",
           backgroundColor: "transparent",
           borderWidth: 2,
           fill: false,
           tension: 0.3,
           pointRadius: 4,
-          pointBackgroundColor: "#c60c30",
+          pointBackgroundColor: "#C8102E",
           pointBorderColor: "#ffffff",
           pointBorderWidth: 1.5
         }
@@ -446,7 +446,7 @@ function initCharts() {
       animation: { duration: 200 },
       plugins: {
         legend: {
-          labels: { color: "#374151", font: { family: "Arial, sans-serif", size: 11 }, boxWidth: 20, padding: 16 }
+          labels: { color: "#374151", font: { family: "Inter, Arial, sans-serif", size: 11 }, boxWidth: 20, padding: 16 }
         },
         tooltip: Object.assign({}, tooltipStyle, {
           callbacks: {
@@ -474,7 +474,7 @@ function initCharts() {
         {
           label: "Denver CPI",
           data: [],
-          backgroundColor: "rgba(198,12,48,0.55)",
+          backgroundColor: "rgba(200,16,46,0.55)",
           borderRadius: 3
         },
         {
@@ -491,7 +491,7 @@ function initCharts() {
       animation: { duration: 200 },
       plugins: {
         legend: {
-          labels: { color: "#374151", font: { family: "Arial, sans-serif", size: 11 }, boxWidth: 20, padding: 16 }
+          labels: { color: "#374151", font: { family: "Inter, Arial, sans-serif", size: 11 }, boxWidth: 20, padding: 16 }
         },
         tooltip: Object.assign({}, tooltipStyle, {
           callbacks: {
@@ -530,8 +530,8 @@ function render() {
   var realD    = (finalCSU / finalInf - 1) * 100;
 
   var GREEN   = "#1a7a3c";
-  var RED     = "#c60c30";
-  var NEUTRAL = "#1a1a1a";
+  var RED     = "#C8102E";
+  var NEUTRAL = "#1e1e1e";
 
   // Cards
   var cardData = [
@@ -631,8 +631,9 @@ function render() {
 
 // ── INIT ──────────────────────────────────────────────────────────────────────
 document.addEventListener("DOMContentLoaded", function() {
-  initCharts();
-  render();
+  // Wait for the Inter web font so chart labels use it too
+  var start = function() { initCharts(); render(); };
+  (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(start, start);
   document.getElementById("salarySlider").addEventListener("input", render);
   document.getElementById("yearSlider").addEventListener("input", render);
 });
