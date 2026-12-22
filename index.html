@@ -159,6 +159,8 @@
     }
     .card-label {
       font-size: 10px;
+      line-height: 1.4;
+      min-height: 2.8em; /* room for two lines so every number lines up */
       color: #6b7280;
       letter-spacing: 0.1em;
       text-transform: uppercase;
@@ -166,7 +168,7 @@
       margin-bottom: 6px;
     }
     .card-value {
-      font-size: 20px;
+      font-size: 24px;
       font-weight: 700;
       letter-spacing: -0.02em;
       font-family: 'Inter', Arial, sans-serif;
@@ -525,8 +527,6 @@ function render() {
   var finalCSU = rows[rows.length - 1].csuSalary;
   var finalInf = rows[rows.length - 1].infSalary;
   var totalGap = finalCSU - finalInf;
-  var csuCum   = (finalCSU / startSalary - 1) * 100;
-  var infCum   = (finalInf / startSalary - 1) * 100;
   var realD    = (finalCSU / finalInf - 1) * 100;
 
   var GREEN   = "#1a7a3c";
@@ -538,13 +538,11 @@ function render() {
     {
       label: "Likely Salary Today",
       value: fmt(finalCSU),
-      sub:   "+" + csuCum.toFixed(1) + "% cumulative",
       color: NEUTRAL
     },
     {
       label: "Inflation Equivalent Salary Today",
       value: fmt(finalInf),
-      sub:   "+" + infCum.toFixed(1) + "% cumulative",
       color: NEUTRAL
     },
     {
