@@ -361,7 +361,7 @@ function buildData(startSalary, startYearIdx) {
     var isStartYear   = (i === 0);
     var effectiveRate = isStartYear ? 0 : (entry.csuRate || 0);
     var note = isStartYear
-      ? "Start year \u2014 no raise (negotiated salary)"
+      ? "Negotiated starting salary"
       : (entry.note || null);
 
     // FY25-26 threshold: only bottom 75% (approx. <$100k) get the raise
