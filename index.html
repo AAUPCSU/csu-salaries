@@ -527,7 +527,7 @@ function render() {
   var totalGap = finalCSU - finalInf;
   var csuCum   = (finalCSU / startSalary - 1) * 100;
   var infCum   = (finalInf / startSalary - 1) * 100;
-  var realD    = csuCum - infCum;
+  var realD    = (finalCSU / finalInf - 1) * 100;;
 
   var GREEN   = "#1a7a3c";
   var RED     = "#c60c30";
